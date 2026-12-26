@@ -1,0 +1,26 @@
+{
+  "id": "./",
+  "name": "CAU Write · 农大作业编辑器",
+  "short_name": "CAU Write",
+  "description": "面向课程作业和论文的非官方本地编辑器",
+  "lang": "zh-CN",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#19212c",
+  "theme_color": "#19212c",
+  "icons": [
+    {
+      "src": "assets/app/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "assets/app/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}

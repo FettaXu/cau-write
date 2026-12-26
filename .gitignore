@@ -1,0 +1,10 @@
+# Never commit local/private data or deployment metadata.
+.openai/
+.env
+.env.*
+*.backup.json
+*-backup.json
+CAU-Write-backup.json
+.DS_Store
+__pycache__/
+node_modules/
